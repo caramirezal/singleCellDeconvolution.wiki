@@ -6,4 +6,8 @@
 
 * [Human Cell Atlas](https://preview.data.humancellatlas.org/). Profiling data of immune cells by single cell RNA-seq 10x methodology.
 
+## Dependencies
+
+* [Cite-seq-Count](https://hoohm.github.io/CITE-seq-Count/). Documentation for Cite-seq-Count a library for counting sequences derived from CITE-seq datasets developed at the New York Genome Center in collaboration with the Satija Lab.
+
 
