@@ -10,7 +10,9 @@
 
 * [Venteicher AS et al, 2017](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89567). Processed data from scRNA-seq quantification of human IDH astrocytomas.
 
-* [Filbin M et al. 2017](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102130). Processed data of scRNA-seq profiling of H3K27M gliomas human cells.
+* [Filbin M et al, 2017](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE102130). Processed data of scRNA-seq profiling of H3K27M gliomas human cells.
+
+* [Darmanis S et al, 2017](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84465). Single cells RNAseq of human primary glioblastoma samples. 
 
 ## Another relevant repositories
 
@@ -21,5 +23,4 @@
 ## Dependencies
 
 * [Cite-seq-Count](https://hoohm.github.io/CITE-seq-Count/). Documentation for Cite-seq-Count a library for counting sequences derived from CITE-seq datasets developed at the New York Genome Center in collaboration with the Satija Lab.
-
 
