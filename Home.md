@@ -24,3 +24,4 @@
 
 * [Cite-seq-Count](https://hoohm.github.io/CITE-seq-Count/). Documentation for Cite-seq-Count a library for counting sequences derived from CITE-seq datasets developed at the New York Genome Center in collaboration with the Satija Lab.
 
+* [dynverse](https://dynverse.org/users/2-quick_start/). A wrapper for many trajectories inference libraries.
