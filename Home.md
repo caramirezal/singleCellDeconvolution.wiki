@@ -20,6 +20,8 @@
 
 * [CITE-seq](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE100866). Cord blood mononucleus cells CITE-seq paper by Stoeckius M et al, 2017. 
 
+* [Chen S et al, 2019](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126074). Quantification of gene expression along with chromatin accesibility by using SNAREseq. 
+
 ## Dependencies
 
 * [Cite-seq-Count](https://hoohm.github.io/CITE-seq-Count/). Documentation for Cite-seq-Count a library for counting sequences derived from CITE-seq datasets developed at the New York Genome Center in collaboration with the Satija Lab.
