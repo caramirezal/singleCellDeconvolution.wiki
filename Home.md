@@ -14,6 +14,8 @@
 
 * [Darmanis S et al, 2017](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84465). Single cells RNAseq of human primary glioblastoma samples. 
 
+* [Allen Brain Map](https://portal.brain-map.org/atlases-and-data/rnaseq). Atlas of single cell gene expression in brain cortical zones for human and mouse species.
+
 ## Another relevant repositories
 
 * [Human Cell Atlas](https://preview.data.humancellatlas.org/). Profiling data of immune cells by single cell RNA-seq 10x methodology.
