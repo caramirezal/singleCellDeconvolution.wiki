@@ -24,6 +24,8 @@
 
 * [Chen S et al, 2019](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE126074). Quantification of gene expression along with chromatin accesibility by using SNAREseq. 
 
+* [Mouse ATAC Atlas](http://atlas.gs.washington.edu/mouse-atac/data/). Repository for scATAC-seq data of mouse tissues. GEO accession raw data can be found [here](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111586).
+
 ## Dependencies
 
 * [Cite-seq-Count](https://hoohm.github.io/CITE-seq-Count/). Documentation for Cite-seq-Count a library for counting sequences derived from CITE-seq datasets developed at the New York Genome Center in collaboration with the Satija Lab.
