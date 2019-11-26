@@ -33,3 +33,5 @@
 * [Galaxy scRNA pipeline](https://galaxyproject.github.io/training-material/topics/transcriptomics/tutorials/scrna-preprocessing/tutorial.html). Tutorial for single cell data processing with a good discussion on demultiplexing.
 
 * [dynverse](https://dynverse.org/users/2-quick_start/). A wrapper for many trajectories inference libraries.
+
+* [SNARE pipeline](https://github.com/chensong611/SNARE_prep). Bioinformatic pipeline for the data processing of SNARE reads.
