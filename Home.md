@@ -30,6 +30,6 @@
 
 * [Cite-seq-Count](https://hoohm.github.io/CITE-seq-Count/). Documentation for Cite-seq-Count a library for counting sequences derived from CITE-seq datasets developed at the New York Genome Center in collaboration with the Satija Lab.
 
-* [Galaxy scRNA pipeline](https://galaxyproject.github.io/training-material/topics/transcriptomics/tutorials/scrna-preprocessing/tutorial.html). Tutorial for single cell data processing.
+* [Galaxy scRNA pipeline](https://galaxyproject.github.io/training-material/topics/transcriptomics/tutorials/scrna-preprocessing/tutorial.html). Tutorial for single cell data processing with a good discussion on demultiplexing.
 
 * [dynverse](https://dynverse.org/users/2-quick_start/). A wrapper for many trajectories inference libraries.
