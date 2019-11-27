@@ -26,7 +26,7 @@
 
 * [Mouse ATAC Atlas](http://atlas.gs.washington.edu/mouse-atac/data/). Repository for scATAC-seq data of mouse tissues. GEO accession raw data can be found [here](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111586).
 
-## Dependencies
+## Software
 
 * [Cite-seq-Count](https://hoohm.github.io/CITE-seq-Count/). Documentation for Cite-seq-Count a library for counting sequences derived from CITE-seq datasets developed at the New York Genome Center in collaboration with the Satija Lab.
 
@@ -35,3 +35,5 @@
 * [dynverse](https://dynverse.org/users/2-quick_start/). A wrapper for many trajectories inference libraries.
 
 * [SNARE pipeline](https://github.com/chensong611/SNARE_prep). Bioinformatic pipeline for the data processing of SNARE reads.
+
+* [SCENIC](https://aertslab.org/#scenic). A library for the analysis of scRNA-seq data developed by Aerts Lab. 
