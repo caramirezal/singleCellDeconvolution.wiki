@@ -37,3 +37,5 @@
 * [SNARE pipeline](https://github.com/chensong611/SNARE_prep). Bioinformatic pipeline for the data processing of SNARE reads.
 
 * [SCENIC](https://aertslab.org/#scenic). A library for the analysis of scRNA-seq data developed by Aerts Lab. 
+
+* [SCRAN](http://bioconductor.org/packages/release/bioc/vignettes/scran/inst/doc/scran.html#3_normalizing_cell-specific_biases). A R package for preprocessing scRNA-seq data. 
