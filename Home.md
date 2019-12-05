@@ -39,3 +39,6 @@
 * [SCENIC](https://aertslab.org/#scenic). A library for the analysis of scRNA-seq data developed by Aerts Lab. 
 
 * [SCRAN](http://bioconductor.org/packages/release/bioc/vignettes/scran/inst/doc/scran.html#3_normalizing_cell-specific_biases). A R package for preprocessing scRNA-seq data. 
+
+* [SNAP](https://github.com/r3fang/SnapTools). A library for the processing and management of scATAC-Seq data. 
+
