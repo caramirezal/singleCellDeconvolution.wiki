@@ -43,3 +43,7 @@
 * [SNAP](https://github.com/r3fang/SnapTools). A library for the processing and management of scATAC-Seq data. 
 
 * [qsub tutorial](http://bioinformatics.mdc-berlin.de/intro2UnixandSGE/sun_grid_engine_for_beginners/how_to_submit_a_job_using_qsub.html). Documentation on qsub jobs for working with servers.
+
+* [fastq-pair](https://github.com/linsalrob/fastq-pair). A python package to process sra, fastq as well as other sequencing format files.
+
+
