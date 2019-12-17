@@ -46,4 +46,4 @@
 
 * [fastq-pair](https://github.com/linsalrob/fastq-pair). A python package to process sra, fastq as well as other sequencing format files.
 
-
+* [Drop-Seq pipeline](https://github.com/broadinstitute/Drop-seq). McCarroll Laboratory Drop-Seq bioinformatic pipeline.
