@@ -47,3 +47,7 @@
 * [fastq-pair](https://github.com/linsalrob/fastq-pair). A python package to process sra, fastq as well as other sequencing format files.
 
 * [Drop-Seq pipeline](https://github.com/broadinstitute/Drop-seq). McCarroll Laboratory Drop-Seq bioinformatic pipeline.
+
+* [Multiview data integration](http://b2slab.upc.edu/wp-content/uploads/2017/07/mv-vignette.html#multiview-clustering). R package for the multiview data integration. Also [read](https://www.biorxiv.org/content/10.1101/2019.12.13.875922v1.full.pdf).
+
+
