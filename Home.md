@@ -50,4 +50,6 @@
 
 * [Multiview data integration](http://b2slab.upc.edu/wp-content/uploads/2017/07/mv-vignette.html#multiview-clustering). R package for the multiview data integration. Also [read](https://www.biorxiv.org/content/10.1101/2019.12.13.875922v1.full.pdf).
 
+* [Liger](https://github.com/MacoskoLab/liger). Integrative NMF algorithms with additional routines for data sets alignments.
+
 
