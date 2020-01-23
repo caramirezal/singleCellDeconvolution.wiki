@@ -1,6 +1,10 @@
 ## Hepatitis C Virus
 
-* [Gerresheim GK et al, 2019](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127713). Transcriptomic and ribosomal profiling of Huh-7.5 hepatoma cell lines during HCV infection.
+* [Gerresheim GK et al, 2019](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127713). Transcriptomic and ribosomal profiling of Huh-7.5 hepatoma cell lines during HCV infection. Fastq files are provided which needs further processing.
+
+* [MackParland SA et al, 2018](https://www.nature.com/articles/s41467-018-06318-7). Characterization of human liver populations using single cell sequencing.
+
+* [Ehltala AA et al, 2016](https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-4850/downloads?geneId=ENSG00000107779). Transcriptomic profiling of HCV infected single cells. 
 
 ## Embryonic Stem Cells project
 
