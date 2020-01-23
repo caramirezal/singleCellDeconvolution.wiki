@@ -1,3 +1,7 @@
+## Hepatitis C Virus
+
+* [Gerresheim GK et al, 2019](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127713). Transcriptomic and ribosomal profiling of Huh-7.5 hepatoma cell lines during HCV infection.
+
 ## Embryonic Stem Cells project
 
 * [Buenrostro J et al, 2015](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE65360). Data from 6 cell types (including HESC and hematopoyetic cells) in human and mouse profiling of chromatin accesibility using scATAC-seq.
