@@ -4,7 +4,13 @@
 
 * [MackParland SA et al, 2018](https://www.nature.com/articles/s41467-018-06318-7). Characterization of human liver populations using single cell sequencing.
 
-* [Ehltala AA et al, 2016](https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-4850/downloads?geneId=ENSG00000107779). Transcriptomic profiling of HCV infected single cells. 
+* **[Ehltala AA et al, 2016](https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-4850/downloads?geneId=ENSG00000107779)**. Transcriptomic profiling of HCV infected single cells.`*`
+
+* **[Miller BC et al, 2019](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE122713)**. Single cell profiling scRNASeq, and also bulk RNA-Seq with ATAC-Seq from exhausted CD8 T cells during viral infections.`*`
+
+* **[Satpathy AT et al, 2019](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE129785)**. Chromatin Accesibilty profiles of 200, 000 single cells in tumor and viral exhausted T Cells. `*`
+
+* [Sen DR  et al, 2016](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87646). Bulk ATAC sequencing of exhausted T cells. 
 
 ## Embryonic Stem Cells project
 
@@ -60,4 +66,4 @@
 
 * [Liger](https://github.com/MacoskoLab/liger). Integrative NMF algorithms with additional routines for data sets alignments.
 
-
+`*` Processed Counts Digital Expression Matrix available.
