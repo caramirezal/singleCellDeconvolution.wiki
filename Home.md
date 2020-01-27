@@ -66,4 +66,8 @@
 
 * [Liger](https://github.com/MacoskoLab/liger). Integrative NMF algorithms with additional routines for data sets alignments.
 
+* [CytoTRACE](https://cytotrace.stanford.edu). A new algorithm for the inference of cellular trajectories written in R.
+
 `*` Processed Counts Digital Expression Matrix available.
+
+
