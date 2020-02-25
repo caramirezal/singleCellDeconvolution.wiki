@@ -68,6 +68,8 @@
 
 * [CytoTRACE](https://cytotrace.stanford.edu). A new algorithm for the inference of cellular trajectories written in R.
 
+* [non-Negative Matrix Factorization](https://github.com/linxihui/NNLM). R package with improved algorithms for faster NMF implementations.
+
 `*` Processed Counts Digital Expression Matrix available.
 
 
